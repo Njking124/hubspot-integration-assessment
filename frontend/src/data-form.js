@@ -9,6 +9,7 @@ import axios from 'axios';
 const endpointMapping = {
     'Notion': 'notion',
     'Airtable': 'airtable',
+    'HubSpot': 'hubspot'
 };
 
 export const DataForm = ({ integrationType, credentials }) => {
@@ -33,20 +34,20 @@ export const DataForm = ({ integrationType, credentials }) => {
                 <TextField
                     label="Loaded Data"
                     value={loadedData || ''}
-                    sx={{mt: 2}}
+                    sx={{ mt: 2 }}
                     InputLabelProps={{ shrink: true }}
                     disabled
                 />
                 <Button
                     onClick={handleLoad}
-                    sx={{mt: 2}}
+                    sx={{ mt: 2 }}
                     variant='contained'
                 >
                     Load Data
                 </Button>
                 <Button
                     onClick={() => setLoadedData(null)}
-                    sx={{mt: 1}}
+                    sx={{ mt: 1 }}
                     variant='contained'
                 >
                     Clear Data
